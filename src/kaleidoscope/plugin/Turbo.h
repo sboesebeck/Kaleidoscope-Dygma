@@ -29,6 +29,8 @@ class Turbo : public kaleidoscope::Plugin {
  public:
   Turbo() {}
 
+  static bool active() { return enable; }
+
   uint16_t interval();
   void interval(uint16_t newVal);
 
