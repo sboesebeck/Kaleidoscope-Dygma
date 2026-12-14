@@ -45,7 +45,7 @@ uint8_t LEDControl::syncDelay = 32;
 uint16_t LEDControl::syncTimer = 0;
 bool LEDControl::enabled_ = true;
 Key LEDControl::pending_next_prev_key_ = Key_NoKey;
-uint8_t user_effects = 3; // Battery status, advertising mode.
+uint8_t user_effects = 5; // Battery status, advertising mode, digital rain, breathe: only reachable by number.
 bool LEDControl::force = false;
 
 LEDControl::LEDControl(void)
